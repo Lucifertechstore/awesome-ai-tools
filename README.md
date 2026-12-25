@@ -20,6 +20,8 @@ A curated list of the best AI productivity tools for Vietnamese users in 2026. M
 | [GitHub Copilot](https://github.com/features/copilot) | Code completion in VS Code | $10/month |
 | [Windsurf Pro](https://codeium.com/windsurf) | AI coding flows | $15/month |
 
+| [9RouterX](https://9routerx.yanstd.dev) | Local Go LLM gateway & token saver for Claude Code, Cursor, Cline, Codex (248 free models) | Free (MIT Open Source) |
+
 ## Design & Creative
 
 | Tool | Best For | Pricing |
